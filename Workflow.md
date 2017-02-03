@@ -13,3 +13,6 @@ https://www.atlassian.com/git/tutorials/comparing-workflows#forking-workflow
 - make changes
 - create pull-request
 - discuss
+
+## Wiki changes
+- Can be performed by any member
