@@ -11,6 +11,9 @@ https://www.atlassian.com/git/tutorials/comparing-workflows#forking-workflow
   "feature/new-environmental-conditions"
 - prefixes: feature, experimental, bug, etc.
 - Add your suggestions to the code
+  Do not use:
+  *git add -A
+  *git commit -A
 - The code should compile for a pull-request! ^_^
 - Try to make small changes for easier discussions
 
