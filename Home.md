@@ -1,5 +1,7 @@
 # Welcome to the **open-simulation-interface** wiki!
 
+##[WORKFLOW](https://github.com/OpenSimulationInterface/open-simulation-interface/wiki/Workflow)
+
 The Open Simulation Interface (OSI) is a generic interface for the environmental perception of automated driving functions in virtual scenarios.(Dated 10.01.2017) 
 
 As the complexity of automated driving functions rapidly increases, the requirements for test and development methods are growing. Testing in virtual environments offers the advantage of completely controlled and reproducible environment conditions. 
