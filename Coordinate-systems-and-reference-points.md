@@ -18,12 +18,12 @@ GroundTruth::vehicle::base::position & GroundTruth::vehicle::base::orientation (
 All positions refer to the middle of the bounding box. This does not depend on the reference frame nor whether it is an ego vehicle.
 
 
-## Example: Position vectors
+## Example: Position vectors of vehicles
 
-A position vector consists of two points:
+A position vector consists of two points + Orientation / coordinate system:
 
-start point: This is defined by the reference frame. (in OSI: sensor frame or world frame)
+start point: This is the origin of the coordinate system. (i.e. sensor frame or world frame)
 
 end point: often referred to as reference point. It is **always** the middle of the bounding box.
 
-Moreover a vector always is dependent of the direction in which it is regarded. This is captured by the reference frame.
+orientation: captured by the coordinate system. (i.e. sensor frame or world frame)
