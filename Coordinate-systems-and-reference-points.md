@@ -7,7 +7,9 @@ Currently only two coordinate systems exist.
 The transformation between those two is performed via
 
 GroundTruth::vehicle::base::position & GroundTruth::vehicle::base::orientation (Position + Orientation of the vehicle)
+
 -> GroundTruth::vehicle::relative_ego_origin (Position + Orientation of the reference point of the environment model, e.g. middle rear axis)
+
 -> SensorData::mounting_position (Position + Orientation of the sensor reference frame)
 
 
