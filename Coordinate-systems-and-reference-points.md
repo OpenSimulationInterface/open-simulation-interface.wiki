@@ -1,10 +1,11 @@
 ## Coordinate systems
 
-Currently only two coordinate systems exist.
+Currently three coordinate systems exist.
 * world frame (for all quantities which are part of groundtruth)
 * sensor frame (for all quantities which are part of sensordata)
+* object frame (for local object coordinates like axle offset vectors)
 
-The transformation between those two for a specific vehicle/sensor is performed using the information in
+The transformation between frames for a specific vehicle/sensor is performed using the information in
 * GroundTruth::vehicle::base::position and ::orientation: These define the position and orientation of the vehicle's reference point, i.e. center of bounding box.
 * GroundTruth::vehicle::relative_ego_origin: This defines the origin of the relative frame of the vehicle, i.e. it defines the offset of the rear axis center relative to the vehicle's reference point (center of bounding box). This offset is static and given in vehicle coordinates.
 * SensorData::mounting_position: This defines the sensor's position and orientation relative to the vehicle frame's origin, i.e. rear axis center, and therefore defines the relative frame of the sensor.
