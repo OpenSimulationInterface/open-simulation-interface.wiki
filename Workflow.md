@@ -16,7 +16,7 @@ https://www.atlassian.com/git/tutorials/comparing-workflows#forking-workflow
   *git commit -A
 - The code should compile for a pull-request! ^_^
 - Try to make small changes for easier discussions
-- The person merging needs to change the InterfaceVersion according to [Versioning](https://github.com/OpenSimulationInterface/open-simulation-interface/wiki/Versioning) before hitting merge
+- The person willing to merge needs to change the InterfaceVersion according to [Versioning](https://github.com/OpenSimulationInterface/open-simulation-interface/wiki/Versioning) before hitting merge
 
 ## Forking Workflow (no member):
 - Create a personal fork on your account
