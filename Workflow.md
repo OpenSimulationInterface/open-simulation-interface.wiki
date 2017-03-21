@@ -2,10 +2,10 @@
 
 ## Git Tutorial:
 
-[1] Chacon, Scott, and Ben Straub. Pro git. Apress, 2014.
-    [Download PDF](http://link.springer.com/book/10.1007%2F978-1-4842-0076-6)
-[2] [Fork a Repo](https://help.github.com/articles/fork-a-repo/#platform-linux)
-[3] [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows#forking-workflow)
+[1] Chacon, Scott, and Ben Straub. Pro git. Apress, 2014. <br>
+    [Download PDF](http://link.springer.com/book/10.1007%2F978-1-4842-0076-6) <br>
+[2] [Fork a Repo](https://help.github.com/articles/fork-a-repo/#platform-linux) <br>
+[3] [Forking Workflow](https://www.atlassian.com/git/tutorials/comparing-workflows#forking-workflow) <br>
 
 ## Branching Workflow (member)
 - Create issues for **fundamental** changes!
