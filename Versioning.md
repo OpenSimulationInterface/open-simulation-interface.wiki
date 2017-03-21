@@ -1,5 +1,7 @@
 The version number is defined in InterfaceVersion::version_number in osi_common.proto as the field's default value.
 
+[Link to Semantic Versioning](http://semver.org/)
+
 Major:
 A change of the major version results in an incompatibility of code and recorded proto messages.
 - An existing field with a number changes its meaning 
