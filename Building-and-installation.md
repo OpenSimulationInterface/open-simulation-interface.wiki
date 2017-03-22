@@ -43,16 +43,23 @@ As an alternative way you can use Visual Studio to build and install OSI.
 1.	Install cmake (minimum required version 3.7):
 *	Download cmake 3.7.2 from the following link: https://cmake.org/files/v3.7/cmake-3.7.2.tar.gz 
 *	Unzip it and navigate to the unzipped folder.
-*	Run the following command: ./bootstrap && make && sudo make install  
+*	Run the following command: 
+```sh
+ ./bootstrap
+ make
+ sudo make install 
+```
 2.	Install Protobuf 2.6.1:
 sudo apt-get install libprotobuf-dev protobuf-compiler
 3.	Clone OpenSimulationInterface/open-simulation-interface  from GitHub and navigate to this directory using a terminal.
 4.	Create a new directory build and navigate into it using the following command: 
 mkdir build & cd build
 5.	Run the following commands to build and install OSI (v2.1.1 or higher required):
+```sh
 cmake -DCMAKE_INSTALL_PREFIX=/usr/local ..
 make
 sudo make install
+```
 
 #	Python
 
