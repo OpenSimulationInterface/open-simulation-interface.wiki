@@ -6,8 +6,8 @@ All the following steps are to be executed with admin rights:
 *	Go to https://cmake.org/download/ 
 *	Download and install cmake-3.8.0-rc2-win64-x64.msi
 2.	Install Protobuf (v2.6.1 or higher required):
-*	Go to https://github.com/google/protobuf/releases?after=v3.0.0-alpha-4.1 
-*	Download and unzip protobuf-2.6.2.zip (after scrolling far down)
+*	Go to [ProtoBuffer Download Page](https://github.com/google/protobuf/releases/tag/v2.6.1)
+*	Download and unzip [protobuf-2.6.1.zip](https://github.com/google/protobuf/releases/download/v2.6.1/protobuf-2.6.1.zip)
 *	Open the protobuf.sln file in the unzipped protobuf-2.6.1\vsprojects with Visual Studio
 *	Build "libprotobuf", "libprotobuf-lite" , "libprotoc" and “protoc”
 *	Set the environmental variables: 
