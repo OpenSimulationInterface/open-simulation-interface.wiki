@@ -56,7 +56,7 @@ As an alternative way you can use Visual Studio to build and install OSI.
 `mkdir build & cd build`
 5.	Run the following commands to build and install OSI (v2.1.1 or higher required):
 ```sh
-cmake -DCMAKE_INSTALL_PREFIX=/usr/local ..
+cmake .. [-DCMAKE_INSTALL_PREFIX=/usr/local]
 make
 sudo make install
 ```
