@@ -1,0 +1,69 @@
+#	Cpp
+
+##	Windows
+All the following steps are to be executed with admin rights:
+1.	Install cmake (v3.7 or higher required):
+<br>a)	Go to https://cmake.org/download/ 
+<br>b)	Download and install cmake-3.8.0-rc2-win64-x64.msi
+2.	Install Protobuf (v2.6.1 or higher required):
+<br>a)	Go to https://github.com/google/protobuf/releases?after=v3.0.0-alpha-4.1 
+<br>b)	Download and unzip protobuf-2.6.2.zip (after scrolling far down)
+<br>c)	Open the protobuf.sln file in protobuf-2.6.1\vsprojects with Visual Studio
+<br>d)	Build "libprotobuf", "libprotobuf-lite" , "libprotoc" and “protoc”
+<br>e)	Set the environmental variables: 
+* 	PATH += path-to-the-directory-containing-your-protoc.exe-file
+*	PROTOBUF = path-to-the-unzipped-protobuf-2.6.1-directory
+*	PROTOBUF_SRC_ROOT_FOLDER = %PROTOBUF%
+*	CMAKE_INCLUDE_PATH = path-to-the-directory-protobuf-2.6.1\src-containing-the-folder-google
+*	CMAKE_LIBRARY_PATH = path-to-the-directory-containing-the-three-created-library-files
+
+3.	Now you are ready to build and install OSI (v2.1.1 or higher required):
+<br>a)	Clone OpenSimulationInterface/open-simulation-interface  from GitHub and navigate to this directory using a terminal.
+<br>b)	Create a new directory build and navigate into it using the following command: Mkdir build & cd build
+<br>c)	Generate a Visual Studio solution file suitable for your version and set the `CMAKE_INSTALL_PREFIX` to a directory where the OSI library and headers should be installed.
+<br>Example using Visual Studio 12 2013 and C:/Libraries/open_simulation_interface as an install directory: 
+```cmd 
+cmake -G "Visual Studio 12 2013" -DCMAKE_INSTALL_PREFIX=C:/Libraries/open_simulation_interface ..
+```
+<br>When no generator is mentioned: cmake would opt for the newest version of Visual Studio available. To see all supported generators please run: cmake –help.
+<br>When CMAKE_INSTALL_PREFIX is not set: cmake would opt for the configured default install directory. 
+<br>d)	Now you can build and install OSI using the following commands:
+cmake --build . 
+ cmake --build . --target install
+As an alternative way you can use Visual Studio to build and install OSI. 
+
+
+
+##	Linux
+1.	Install cmake (minimum required version 3.7):
+<br>a)	Download cmake 3.7.2 from the following link: https://cmake.org/files/v3.7/cmake-3.7.2.tar.gz 
+<br>b)	Unzip it and navigate to the unzipped folder.
+<br>c)	Run the following command: ./bootstrap && make && sudo make install  
+2.	Install Protobuf 2.6.1:
+sudo apt-get install libprotobuf-dev protobuf-compiler
+3.	Clone OpenSimulationInterface/open-simulation-interface  from GitHub and navigate to this directory using a terminal.
+4.	Create a new directory build and navigate into it using the following command: 
+mkdir build & cd build
+5.	Run the following commands to build and install OSI (v2.1.1 or higher required):
+cmake -DCMAKE_INSTALL_PREFIX=/usr/local ..
+make
+sudo make install
+
+#	Python
+
+##	Windows
+1.	Login with admin rights
+2.	Go to: https://www.python.org/downloads/release/python-360/ and download Windows x86 executable installer.
+3.	Run the installer
+4.	In the first step of the installer check ‘Add Python 3.6 to PATH’, then finish installation
+5.	In the cmd: navigate to the directory containing the .proto files, then run the following command: python setup.py install
+
+
+
+##	Linux
+1.	Get protobuf compiler 2.6.1:
+sudo apt-get install libprotobuf-dev protobuf-compiler
+2.	Clone OpenSimulationInterface/open-simulation-interface  from GitHub.
+3.	Install the missing python packages. (sudo apt-get install python-setuptools)
+4.	Run the following command in the appropriate directory: 
+sudo python setup.py install
