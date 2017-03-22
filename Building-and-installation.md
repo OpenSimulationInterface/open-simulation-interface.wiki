@@ -68,7 +68,7 @@ sudo make install
 2.	Go to: https://www.python.org/downloads/release/python-360/ and download Windows x86 executable installer.
 3.	Run the installer
 4.	In the first step of the installer check ‘Add Python 3.6 to PATH’, then finish installation
-5.	In the cmd: navigate to the directory containing the .proto files, then run the following command: python setup.py install
+5.	In the cmd: navigate to the directory containing the .proto files, then run the following command: `python setup.py install`
 
 
 
@@ -78,4 +78,4 @@ sudo apt-get install libprotobuf-dev protobuf-compiler
 2.	Clone OpenSimulationInterface/open-simulation-interface  from GitHub.
 3.	Install the missing python packages. (sudo apt-get install python-setuptools)
 4.	Run the following command in the appropriate directory: 
-sudo python setup.py install
+`sudo python setup.py install`
