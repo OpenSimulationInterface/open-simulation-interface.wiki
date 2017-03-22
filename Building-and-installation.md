@@ -11,15 +11,15 @@ All the following steps are to be executed with admin rights:
 <br>c)	Open the protobuf.sln file in protobuf-2.6.1\vsprojects with Visual Studio
 <br>d)	Build "libprotobuf", "libprotobuf-lite" , "libprotoc" and “protoc”
 <br>e)	Set the environmental variables: 
-* 	PATH += path-to-the-directory-containing-your-protoc.exe-file
-*	PROTOBUF = path-to-the-unzipped-protobuf-2.6.1-directory
-*	PROTOBUF_SRC_ROOT_FOLDER = %PROTOBUF%
-*	CMAKE_INCLUDE_PATH = path-to-the-directory-protobuf-2.6.1\src-containing-the-folder-google
-*	CMAKE_LIBRARY_PATH = path-to-the-directory-containing-the-three-created-library-files
+* 	`PATH`+= path-to-the-directory-containing-your-protoc.exe-file
+*	`PROTOBUF` = path-to-the-unzipped-protobuf-2.6.1-directory
+*	`PROTOBUF_SRC_ROOT_FOLDER` = %PROTOBUF%
+*	`CMAKE_INCLUDE_PATH` = path-to-the-directory-protobuf-2.6.1\src-containing-the-folder-google
+*	`CMAKE_LIBRARY_PATH` = path-to-the-directory-containing-the-three-created-library-files
 
 3.	Now you are ready to build and install OSI (v2.1.1 or higher required):
 <br>a)	Clone OpenSimulationInterface/open-simulation-interface  from GitHub and navigate to this directory using a terminal.
-<br>b)	Create a new directory build and navigate into it using the following command: Mkdir build & cd build
+<br>b)	Create a new directory build and navigate into it using the following command: `Mkdir build & cd build`
 <br>c)	Generate a Visual Studio solution file suitable for your version and set the `CMAKE_INSTALL_PREFIX` to a directory where the OSI library and headers should be installed.
 <br>Example using Visual Studio 12 2013 and C:/Libraries/open_simulation_interface as an install directory: 
 ```cmd 
