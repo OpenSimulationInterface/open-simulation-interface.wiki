@@ -11,7 +11,7 @@ All the following steps are to be executed with admin rights:
 <br>c)	Open the protobuf.sln file in the unzipped protobuf-2.6.1\vsprojects with Visual Studio
 <br>d)	Build "libprotobuf", "libprotobuf-lite" , "libprotoc" and “protoc”
 <br>e)	Set the environmental variables: 
-* 	`PATH`+= path-to-the-directory-containing-your-protoc.exe-file
+* 	`PATH`+= path-to-the-directory-containing-the-just-created-protoc.exe-file
 *	`PROTOBUF` = path-to-the-unzipped-protobuf-2.6.1-directory
 *	`PROTOBUF_SRC_ROOT_FOLDER` = %PROTOBUF%
 *	`CMAKE_INCLUDE_PATH` = path-to-the-directory-protobuf-2.6.1\src-containing-the-folder-google
