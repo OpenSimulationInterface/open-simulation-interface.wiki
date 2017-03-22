@@ -18,7 +18,7 @@ All the following steps are to be executed with admin rights:
 >*	`CMAKE_LIBRARY_PATH` = path-to-the-directory-containing-the-three-created-library-files
 
 3.	Now you are ready to build and install OSI (v2.1.1 or higher required):
-*	Clone OpenSimulationInterface/open-simulation-interface  from GitHub and navigate to this directory using a terminal.
+*	Clone [OpenSimulationInterface/open-simulation-interface](https://github.com/OpenSimulationInterface/open-simulation-interface.git) from GitHub and navigate to this directory using a terminal.
 *	Create a new directory build/ and navigate into it using the following command: `Mkdir build & cd build`
 * Generate a Visual Studio solution file suitable for your version and set the `CMAKE_INSTALL_PREFIX` to a directory where the OSI library and headers should be installed.
 >* When no generator is mentioned: cmake would opt for the newest version of Visual Studio available. To see all supported generators please run: `cmake –help`.
@@ -51,7 +51,7 @@ As an alternative way you can use Visual Studio to build and install OSI.
 ```
 2.	Install Protobuf 2.6.1:
 sudo apt-get install libprotobuf-dev protobuf-compiler
-3.	Clone OpenSimulationInterface/open-simulation-interface  from GitHub and navigate to this directory using a terminal.
+3.	Clone [OpenSimulationInterface/open-simulation-interface](https://github.com/OpenSimulationInterface/open-simulation-interface.git) from GitHub and navigate to this directory using a terminal.
 4.	Create a new directory build and navigate into it using the following command: 
 mkdir build & cd build
 5.	Run the following commands to build and install OSI (v2.1.1 or higher required):
@@ -68,14 +68,15 @@ sudo make install
 2.	Go to: https://www.python.org/downloads/release/python-360/ and download Windows x86 executable installer.
 3.	Run the installer
 4.	In the first step of the installer check ‘Add Python 3.6 to PATH’, then finish installation
-5.	In the cmd: navigate to the directory containing the .proto files, then run the following command: `python setup.py install`
+5. Clone [OpenSimulationInterface/open-simulation-interface](https://github.com/OpenSimulationInterface/open-simulation-interface.git) from GitHub and navigate to this directory using a terminal.
+6.	In the cmd: navigate to the directory containing the .proto files, then run the following command: `python setup.py install`
 
 
 
 ##	Linux
 1.	Get protobuf compiler 2.6.1:
 sudo apt-get install libprotobuf-dev protobuf-compiler
-2.	Clone OpenSimulationInterface/open-simulation-interface  from GitHub.
+2.	Clone [OpenSimulationInterface/open-simulation-interface](https://github.com/OpenSimulationInterface/open-simulation-interface.git) from GitHub.
 3.	Install the missing python packages. 
 `sudo apt-get install python-setuptools`
 4.	Run the following command in the appropriate directory: 
