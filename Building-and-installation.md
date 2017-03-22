@@ -25,11 +25,13 @@ All the following steps are to be executed with admin rights:
 ```cmd 
 cmake -G "Visual Studio 12 2013" -DCMAKE_INSTALL_PREFIX=C:/Libraries/open_simulation_interface ..
 ```
-<br>When no generator is mentioned: cmake would opt for the newest version of Visual Studio available. To see all supported generators please run: cmake –help.
-<br>When CMAKE_INSTALL_PREFIX is not set: cmake would opt for the configured default install directory. 
+<br>When no generator is mentioned: cmake would opt for the newest version of Visual Studio available. To see all supported generators please run: `cmake –help`.
+<br>When `CMAKE_INSTALL_PREFIX` is not set: cmake would opt for the configured default install directory. 
 <br>d)	Now you can build and install OSI using the following commands:
+```cmd 
 cmake --build . 
- cmake --build . --target install
+cmake --build . --target install
+```
 As an alternative way you can use Visual Studio to build and install OSI. 
 
 
