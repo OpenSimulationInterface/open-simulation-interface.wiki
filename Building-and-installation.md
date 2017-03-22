@@ -69,7 +69,7 @@ sudo make install
 3.	Run the installer
 4.	In the first step of the installer check ‘Add Python 3.6 to PATH’, then finish installation
 5. Clone [OpenSimulationInterface/open-simulation-interface](https://github.com/OpenSimulationInterface/open-simulation-interface.git) from GitHub and navigate to this directory using a terminal.
-6.	In the cmd: navigate to the directory containing the .proto files, then run the following command: `python setup.py install`
+6.	Run the following command: `python setup.py install`
 
 
 
