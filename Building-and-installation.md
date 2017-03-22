@@ -8,7 +8,7 @@ All the following steps are to be executed with admin rights:
 2.	Install Protobuf (v2.6.1 or higher required):
 <br>a)	Go to https://github.com/google/protobuf/releases?after=v3.0.0-alpha-4.1 
 <br>b)	Download and unzip protobuf-2.6.2.zip (after scrolling far down)
-<br>c)	Open the protobuf.sln file in protobuf-2.6.1\vsprojects with Visual Studio
+<br>c)	Open the protobuf.sln file in the unzipped protobuf-2.6.1\vsprojects with Visual Studio
 <br>d)	Build "libprotobuf", "libprotobuf-lite" , "libprotoc" and “protoc”
 <br>e)	Set the environmental variables: 
 * 	`PATH`+= path-to-the-directory-containing-your-protoc.exe-file
