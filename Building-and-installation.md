@@ -75,7 +75,7 @@ sudo make install
 
 ##	Linux
 1.	Get protobuf compiler 2.6.1:
-sudo apt-get install libprotobuf-dev protobuf-compiler
+`sudo apt-get install libprotobuf-dev protobuf-compiler`
 2.	Clone [OpenSimulationInterface/open-simulation-interface](https://github.com/OpenSimulationInterface/open-simulation-interface.git) from GitHub.
 3.	Install the missing python packages. 
 `sudo apt-get install python-setuptools`
