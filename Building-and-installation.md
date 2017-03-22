@@ -3,31 +3,34 @@
 ##	Windows
 All the following steps are to be executed with admin rights:
 1.	Install cmake (v3.7 or higher required):
-<br>a)	Go to https://cmake.org/download/ 
-<br>b)	Download and install cmake-3.8.0-rc2-win64-x64.msi
+*	Go to https://cmake.org/download/ 
+*	Download and install cmake-3.8.0-rc2-win64-x64.msi
 2.	Install Protobuf (v2.6.1 or higher required):
-<br>a)	Go to https://github.com/google/protobuf/releases?after=v3.0.0-alpha-4.1 
-<br>b)	Download and unzip protobuf-2.6.2.zip (after scrolling far down)
-<br>c)	Open the protobuf.sln file in the unzipped protobuf-2.6.1\vsprojects with Visual Studio
-<br>d)	Build "libprotobuf", "libprotobuf-lite" , "libprotoc" and “protoc”
-<br>e)	Set the environmental variables: 
-* 	`PATH`+= path-to-the-directory-containing-the-just-created-protoc.exe-file
-*	`PROTOBUF` = path-to-the-unzipped-protobuf-2.6.1-directory
-*	`PROTOBUF_SRC_ROOT_FOLDER` = %PROTOBUF%
-*	`CMAKE_INCLUDE_PATH` = path-to-the-directory-protobuf-2.6.1\src-containing-the-folder-google
-*	`CMAKE_LIBRARY_PATH` = path-to-the-directory-containing-the-three-created-library-files
+*	Go to https://github.com/google/protobuf/releases?after=v3.0.0-alpha-4.1 
+*	Download and unzip protobuf-2.6.2.zip (after scrolling far down)
+*	Open the protobuf.sln file in the unzipped protobuf-2.6.1\vsprojects with Visual Studio
+*	Build "libprotobuf", "libprotobuf-lite" , "libprotoc" and “protoc”
+*	Set the environmental variables: 
+>* 	`PATH`+= path-to-the-directory-containing-the-just-created-protoc.exe-file
+>*	`PROTOBUF` = path-to-the-unzipped-protobuf-2.6.1-directory
+>*	`PROTOBUF_SRC_ROOT_FOLDER` = %PROTOBUF%
+>*	`CMAKE_INCLUDE_PATH` = path-to-the-directory-protobuf-2.6.1\src-containing-the-folder-google
+>*	`CMAKE_LIBRARY_PATH` = path-to-the-directory-containing-the-three-created-library-files
 
 3.	Now you are ready to build and install OSI (v2.1.1 or higher required):
-<br>a)	Clone OpenSimulationInterface/open-simulation-interface  from GitHub and navigate to this directory using a terminal.
-<br>b)	Create a new directory build/ and navigate into it using the following command: `Mkdir build & cd build`
-<br>c)	Generate a Visual Studio solution file suitable for your version and set the `CMAKE_INSTALL_PREFIX` to a directory where the OSI library and headers should be installed.
-<br>Example using Visual Studio 12 2013 and C:/Libraries/open_simulation_interface as an install directory: 
-```cmd 
-cmake -G "Visual Studio 12 2013" -DCMAKE_INSTALL_PREFIX=C:/Libraries/open_simulation_interface ..
-```
+*	Clone OpenSimulationInterface/open-simulation-interface  from GitHub and navigate to this directory using a terminal.
+*	Create a new directory build/ and navigate into it using the following command: `Mkdir build & cd build`
+*       Generate a Visual Studio solution file suitable for your version and set the `CMAKE_INSTALL_PREFIX` to a directory where the OSI library and headers should be installed.
 <br>When no generator is mentioned: cmake would opt for the newest version of Visual Studio available. To see all supported generators please run: `cmake –help`.
-<br>When `CMAKE_INSTALL_PREFIX` is not set: cmake would opt for the configured default install directory. 
-<br>d)	Now you can build and install OSI using the following commands:
+<br>When `CMAKE_INSTALL_PREFIX` is not set: cmake would opt for the configured default install directory.  
+```cmd 
+cmake .. [-G <generator>] [-DCMAKE_INSTALL_PREFIX=<osi-install-directory>]
+```
+Example using Visual Studio 12 2013 and C:/Libraries/open_simulation_interface as an install directory: 
+```cmd
+cmake .. -G "Visual Studio 12 2013" -DCMAKE_INSTALL_PREFIX=C:/Libraries/open_simulation_interface
+```
+*	Now you can build and install OSI using the following commands:
 ```cmd 
 cmake --build . 
 cmake --build . --target install
@@ -38,9 +41,9 @@ As an alternative way you can use Visual Studio to build and install OSI.
 
 ##	Linux
 1.	Install cmake (minimum required version 3.7):
-<br>a)	Download cmake 3.7.2 from the following link: https://cmake.org/files/v3.7/cmake-3.7.2.tar.gz 
-<br>b)	Unzip it and navigate to the unzipped folder.
-<br>c)	Run the following command: ./bootstrap && make && sudo make install  
+*	Download cmake 3.7.2 from the following link: https://cmake.org/files/v3.7/cmake-3.7.2.tar.gz 
+*	Unzip it and navigate to the unzipped folder.
+*	Run the following command: ./bootstrap && make && sudo make install  
 2.	Install Protobuf 2.6.1:
 sudo apt-get install libprotobuf-dev protobuf-compiler
 3.	Clone OpenSimulationInterface/open-simulation-interface  from GitHub and navigate to this directory using a terminal.
