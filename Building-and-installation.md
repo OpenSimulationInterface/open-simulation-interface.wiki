@@ -20,9 +20,9 @@ All the following steps are to be executed with admin rights:
 3.	Now you are ready to build and install OSI (v2.1.1 or higher required):
 *	Clone OpenSimulationInterface/open-simulation-interface  from GitHub and navigate to this directory using a terminal.
 *	Create a new directory build/ and navigate into it using the following command: `Mkdir build & cd build`
-*       Generate a Visual Studio solution file suitable for your version and set the `CMAKE_INSTALL_PREFIX` to a directory where the OSI library and headers should be installed.
-<br>When no generator is mentioned: cmake would opt for the newest version of Visual Studio available. To see all supported generators please run: `cmake –help`.
-<br>When `CMAKE_INSTALL_PREFIX` is not set: cmake would opt for the configured default install directory.  
+* Generate a Visual Studio solution file suitable for your version and set the `CMAKE_INSTALL_PREFIX` to a directory where the OSI library and headers should be installed.
+>* When no generator is mentioned: cmake would opt for the newest version of Visual Studio available. To see all supported generators please run: `cmake –help`.
+>* When `CMAKE_INSTALL_PREFIX` is not set: cmake would opt for the configured default install directory.  
 ```cmd 
 cmake .. [-G <generator>] [-DCMAKE_INSTALL_PREFIX=<osi-install-directory>]
 ```
