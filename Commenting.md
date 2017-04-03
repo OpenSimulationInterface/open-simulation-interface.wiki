@@ -1,0 +1,46 @@
+During the building process of open simulation interface (using the `proto2cpp` filter), doxygen is creating a documentation processing all comments written in the code of the interface. In order to do that doxygen needs the comments to be written in a certain way. Please follow these rules to achieve that the documentation is created correctly.
+You will find further information on doxygen [here](https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html).
+
+## Comment block syntax
+
+Please start every comment with `//` and do not use `///`.
+
+
+## Commenting on messages
+
+When writing comments specifying messages please use the following template:
+
+```cmd
+//
+// \brief <Add brief description of your message here>
+//
+// <Add more detailed description here>
+// <Feel free to write more than one line of detailed description>
+//
+message ExampleMessage
+{
+...
+}
+```
+
+
+## Commenting on fields and enums
+
+Doxygen will interpret a comment consisting just of one single line as a brief description. However to keep the style of the documentation coherent there should not be any brief description when commenting on fields and enums. That is why adding one more empty line when commenting just one line becomes necessary. There is no need for an extra empty line if you are commenting more than one line anyways.
+
+```cmd
+// <Add your single line comment like this>
+//
+```
+
+```cmd
+// <If you write two or more lines of comments...>
+// <... you do not need to add an empty line>
+```
+
+
+## Comments with references / links
+
+With `[<add name of your link>](<add url of your link>)` you can integrate a link to a certain homepage in while commenting.
+
+If you need to reference to another message etc. you can achieve that by just using the exact same name of this message (upper and lower case sensitive) in your comment.
