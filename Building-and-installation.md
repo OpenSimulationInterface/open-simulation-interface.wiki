@@ -1,4 +1,5 @@
 #	Cpp
+_**Please keep in mind that the C++ installing process and the cmake install prefix presented below are not implemented in the current version of the master branch yet! While working with the open simulation interface master branch just follow the steps regarding the configuration of cmake/protobuf and the building process!**_
 
 ##	Windows
 All the following steps are to be executed with admin rights:
