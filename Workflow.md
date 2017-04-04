@@ -32,11 +32,12 @@
 ## Issues:
 - Everyone can create an issue
 - Issues may be created to discuss:
-  *problems
-  *bugs
-  *feature requests
-  *ideas
-  *I am sad -> please help me
+    * problems
+    * bugs
+    * feature requests
+    * ideas
+    * I am sad -> please help me
+- If practicable issues should be closed by a referenced pull request or commit ([Keywords for closing issues](https://help.github.com/articles/closing-issues-via-commit-messages/))
 
 ## Wiki changes
 - Can be performed by any member
