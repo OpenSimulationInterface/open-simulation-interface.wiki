@@ -26,13 +26,13 @@ message ExampleMessage
 
 ## Commenting on fields and enums
 
-Doxygen will interpret a comment consisting just of one single line as a brief description. However to keep the style of the documentation coherent there should not be any brief description when commenting on fields and enums. That is why adding one more empty line when commenting just one line becomes necessary. There is no need for an extra empty line if you are commenting more than one line anyways.
+Doxygen will interpret a comment consisting just of one single line as a brief description. However to keep the style of the documentation coherent there should not be any brief description when commenting on fields and enums. That is why adding one more empty line when commenting just one line becomes necessary.
 
 ```cmd
 // <Add your single line comment like this>
 //
 ```
-
+There is no need for an extra empty line if you are commenting more than one line anyways.
 ```cmd
 // <If you write two or more lines of comments...>
 // <... you do not need to add an empty line>
@@ -41,6 +41,14 @@ Doxygen will interpret a comment consisting just of one single line as a brief d
 
 ## Comments with references / links
 
-With `[<add name of your link>](<add url of your link>)` you can integrate a link to a certain homepage in while commenting.
+With `[<add name of your link>](<add url of your link>)` you can integrate a link to a certain homepage while commenting.
 
 If you need to reference to another message etc. you can achieve that by just using the exact same name of this message (upper and lower case sensitive) in your comment.
+
+
+## Comments with images
+To include images write your comment similar to this template:
+```cmd
+// \image html <Add name of your image> "<Add optional caption here>"
+```
+Please place all your included images here: `./open-simulation-interface/docs/images`
