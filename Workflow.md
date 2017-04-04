@@ -37,7 +37,7 @@
     * feature requests
     * ideas
     * I am sad -> please help me
-- If practicable issues should be closed by a referenced pull request or commit ([Keywords for closing issues](https://help.github.com/articles/closing-issues-via-commit-messages/))
+- If practicable issues should be closed by a referenced pull request or commit <br>([Here](https://help.github.com/articles/closing-issues-via-commit-messages/) you can find keywords to close issues automatically)
 
 ## Wiki changes
 - Can be performed by any member
