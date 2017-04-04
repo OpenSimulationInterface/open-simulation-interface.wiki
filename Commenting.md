@@ -52,3 +52,6 @@ To include images write your comment similar to this template:
 // \image html <Add name of your image> "<Add optional caption here>"
 ```
 Please place all your included images here: `./open-simulation-interface/docs/images`
+
+
+<br><br>_**For any additional comment styles see [list](https://www.stack.nl/%7Edimitri/doxygen/manual/commands.html) of doxygen commands.**_
