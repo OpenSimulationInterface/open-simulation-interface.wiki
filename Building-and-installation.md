@@ -34,12 +34,11 @@ cmake .. -G "Visual Studio 12 2013" -DCMAKE_INSTALL_PREFIX=C:/Libraries/open_sim
 ```
 Now you can build and install OSI using the following commands:
 ```cmd 
-cmake --build . 
+cmake --build . [--config Release]
 cmake --build . --target install
 ```
 As an alternative way you can use Visual Studio to build and install OSI. 
-
-
+P.S.: If you build in a Release configuration, please make sure that the `protobuf` libraries and executable are also compiled with release settings.
 
 ##	Linux
 1.	Install cmake (minimum required version 3.7):
@@ -65,6 +64,7 @@ cmake .. [-DCMAKE_INSTALL_PREFIX=/usr/local]
 make
 sudo make install
 ```
+P.S.: To build a 32-bit target under 64-bit linux, please add `-DCMAKE_CXX_FLAGS="-m32"` to the `cmake` command. In this case, please make sure that `protobuf` is in a 32-bit mode too.
 
 #	Python
 
