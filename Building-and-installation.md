@@ -38,7 +38,7 @@ cmake --build . [--config Release]
 cmake --build . --target install
 ```
 As an alternative way you can use Visual Studio to build and install OSI. 
-P.S.: If you build in a Release configuration, please make sure that the `protobuf` libraries and executable are also compiled with release settings.
+<br> P.S.: If you build in a Release configuration, please make sure that the `protobuf` libraries and executable are also compiled with release settings.
 
 ##	Linux
 1.	Install cmake (minimum required version 3.7):
