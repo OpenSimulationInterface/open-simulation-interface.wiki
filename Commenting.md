@@ -43,8 +43,19 @@ There is no need for an extra empty line if you are commenting more than one lin
 
 With `[<add name of your link>](<add url of your link>)` you can integrate a link to a certain homepage while commenting.
 
-If you need to reference to another message etc. you can achieve that by just using the exact same name of this message (upper and lower case sensitive) in your comment.
+If you need to reference to another message etc., you can achieve that by just using the exact same name of this message (upper and lower case sensitive) in your comment and put '\c' in front of the message name.
 
+```cmd
+// A reference to \c GroundTruth message.
+```
+
+If you want to reference a nested message, use '::' instead of '.' as separators in comments.
+
+If you want to reference message fields and enums add '#' to the enum/field name.
+
+```cmd
+// A reference to a enum e.g. \c #COLOR_GREEN.
+```
 
 ## Comments with images
 To include images write your comment similar to this template:
