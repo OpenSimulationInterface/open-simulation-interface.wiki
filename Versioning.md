@@ -5,8 +5,8 @@ The version number is defined in InterfaceVersion::version_number in osi_common.
 Major:
 A change of the major version results in an incompatibility of code and recorded proto messages.
 - An existing field with a number changes its meaning 
-  optional double field = 1; -> repeated double field = 1;
-  Changing the definition of units of a field
+  `optional double field = 1;` -> `repeated double field = 1;`
+  Changing the definition of units or interpretation of a field
 - Deleting a field and reusing the field number
 - Changing the technology
   ProtoBuffer -> FlatBuffer
