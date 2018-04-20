@@ -1,8 +1,30 @@
 # Welcome to the **open-simulation-interface** wiki!
 
+## What is it?
+
 The Open Simulation Interface (OSI) is a generic interface for the environmental perception of automated driving functions in virtual scenarios.
 
 As the complexity of automated driving functions rapidly increases, the requirements for test and development methods are growing. Testing in virtual environments offers the advantage of completely controlled and reproducible environment conditions. 
+
+## Updates
+
+* [Download an official release](https://github.com/OpenSimulationInterface/open-simulation-interface/releases)
+* [Visit the development repository.](https://github.com/OpenSimulationInterface/open-simulation-interface)
+
+## Documentation
+
+_You still have to create the documentation yourself with doxygen._
+
+## Discussion
+
+[Visit the issue list.](https://github.com/OpenSimulationInterface/open-simulation-interface/issues)
+
+## Academic links
+
+The research is published at the Technical University Munich (TUM)
+[Research Report](https://www.hot.ei.tum.de/forschung/automotive-veroeffentlichungen/)
+
+## Additional information
 
 In order to achieve widespread use of driving simulators for function developers, the connection between the function development framework and the simulation environment has to rely on generic and standardized interfaces. An easy and straightforward compatibility between automated driving functions and the variety of available driving simulation frameworks is made possible by OSI. OSI was developed exactly for this purpose and addresses the emerging standard ISO 23150 for real sensors' standardized communication interface.
 
@@ -20,7 +42,3 @@ The **SensorView** interface is derived from **GroundTruth** and used as input t
 
 The authors' vision is to be able to connect any automated driving function to any driving simulator and emerging new hardware sensor generations with a standardized ISO 23150 interface. This will simplify integration and thus significantly strengthen the accessibility and usefulness of virtual testing.
 
-
-
-The research is published at the Technical University Munich (TUM)
-[Research Report](https://www.hot.ei.tum.de/forschung/automotive-veroeffentlichungen/)
