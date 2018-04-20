@@ -8,7 +8,7 @@ As the complexity of automated driving functions rapidly increases, the requirem
 
 ## Updates
 
-* [Download an official release](https://github.com/OpenSimulationInterface/open-simulation-interface/releases)
+* [Download an official release.](https://github.com/OpenSimulationInterface/open-simulation-interface/releases)
 * [Visit the development repository.](https://github.com/OpenSimulationInterface/open-simulation-interface)
 
 ## Documentation
