@@ -24,7 +24,7 @@ _You still have to create the documentation yourself with doxygen._
 The research is published at the Technical University Munich (TUM)
 [Research Report](https://www.hot.ei.tum.de/forschung/automotive-veroeffentlichungen/)
 
-## Additional information
+## Additional information and vision
 
 In order to achieve widespread use of driving simulators for function developers, the connection between the function development framework and the simulation environment has to rely on generic and standardized interfaces. An easy and straightforward compatibility between automated driving functions and the variety of available driving simulation frameworks is made possible by OSI. OSI was developed exactly for this purpose and addresses the emerging standard ISO 23150 for real sensors' standardized communication interface.
 
