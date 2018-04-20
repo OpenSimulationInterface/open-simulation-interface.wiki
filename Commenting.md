@@ -38,10 +38,6 @@ There is no need for an extra empty line if you are commenting more than one lin
 // <... you do not need to add an empty line>
 ```
 
-## Comments with links
-
-With `[<add name of your link>](<add url of your link>)` you can integrate a link to a certain homepage while commenting.
-
 ## Comments with doxygen references
 
 If you need to reference to another message etc., you can achieve that by just using the exact same name of this message (upper and lower case sensitive) in your comment and put '\c' in front of the message name.
@@ -57,8 +53,12 @@ If you want to reference message fields and enums add '#' to the enum/field name
 ```cmd
 // A reference to a enum e.g. \c #COLOR_GREEN.
 ```
+## Comments with links
+
+With `[<add name of your link>](<add url of your link>)` you can integrate a link to a certain homepage while commenting.
 
 ## Comments with images
+
 To include images write your comment similar to this template:
 ```cmd
 // \image html <Add name of your image> "<Add optional caption here>"
