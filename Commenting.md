@@ -1,5 +1,7 @@
-During the building process of open simulation interface (using the `proto2cpp` filter), doxygen is creating a documentation processing all comments written in the code of the interface. In order to do that doxygen needs the comments to be written in a certain way. Please follow these rules to achieve that the documentation is created correctly.
+During the building process of open simulation interface (using the [`proto2cpp`](https://github.com/OpenSimulationInterface/proto2cpp) filter), doxygen is creating a documentation processing all comments written in the code of the interface. In order to do that doxygen needs the comments to be written in a certain way. Please follow these rules to achieve that the documentation is created correctly.
 You will find further information on doxygen [here](https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html).
+
+_**For any additional comment styles see [list](https://www.stack.nl/%7Edimitri/doxygen/manual/commands.html) of doxygen commands.**_
 
 ## Comment block syntax
 
@@ -38,6 +40,7 @@ There is no need for an extra empty line if you are commenting more than one lin
 // <... you do not need to add an empty line>
 ```
 
+
 ## Comments with doxygen references
 
 If you need to reference to another message etc., you can achieve that by just using the exact same name of this message (upper and lower case sensitive) in your comment and put '\c' in front of the message name.
@@ -53,9 +56,12 @@ If you want to reference message fields and enums add '#' to the enum/field name
 ```cmd
 // A reference to a enum e.g. \c #COLOR_GREEN.
 ```
+
+
 ## Comments with links
 
 With `[<add name of your link>](<add url of your link>)` you can integrate a link to a certain homepage while commenting.
+
 
 ## Comments with images
 
@@ -63,7 +69,4 @@ To include images write your comment similar to this template:
 ```cmd
 // \image html <Add name of your image> "<Add optional caption here>"
 ```
-Please place all your included images here: `./open-simulation-interface/docs/images`
-
-
-<br><br>_**For any additional comment styles see [list](https://www.stack.nl/%7Edimitri/doxygen/manual/commands.html) of doxygen commands.**_
+Please place all your included images in [`./open-simulation-interface/docs/images`](https://github.com/OpenSimulationInterface/open-simulation-interface/tree/master/doc/images).
