@@ -17,12 +17,12 @@ As the complexity of automated driving functions rapidly increases, the requirem
 
 ## Discussion
 
-[Visit the issue list.](https://github.com/OpenSimulationInterface/open-simulation-interface/issues)
+* [Visit the issue list.](https://github.com/OpenSimulationInterface/open-simulation-interface/issues)
 
 ## Academic links
 
-The research is published at the Technical University Munich (TUM)
-[Research Report](https://www.hot.ei.tum.de/forschung/automotive-veroeffentlichungen/)
+* The research is published at the Technical University Munich (TUM)
+  [Research Report](https://www.hot.ei.tum.de/forschung/automotive-veroeffentlichungen/)
 
 ## Additional information and vision
 
