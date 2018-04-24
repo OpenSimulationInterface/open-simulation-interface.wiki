@@ -13,7 +13,7 @@ As the complexity of automated driving functions rapidly increases, the requirem
 
 ## Documentation
 
-_You still have to create the documentation yourself with doxygen._
+* [Visit the doxygen documentation of the actual GitHub Master Branch](https://opensimulationinterface.github.io/open-simulation-interface/)
 
 ## Discussion
 
