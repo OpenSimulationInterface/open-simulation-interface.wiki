@@ -4,7 +4,13 @@
 
 The Open Simulation Interface (OSI) is a generic interface for the environmental perception of automated driving functions in virtual scenarios.
 
-As the complexity of automated driving functions rapidly increases, the requirements for test and development methods are growing. Testing in virtual environments offers the advantage of completely controlled and reproducible environment conditions. 
+As the complexity of automated driving functions rapidly increases, the requirements for test and development methods are growing. Testing in virtual environments offers the advantage of completely controlled and reproducible environment conditions.
+
+In this context, OSI defines generic interfaces to ensure modularity, integrability, and interchangeability of the individual components:
+
+![](https://user-images.githubusercontent.com/40625995/44273043-a71a7080-a23e-11e8-8a11-c73a3f3b4843.png)
+
+For further information, please have a look at the [project vision](https://github.com/OpenSimulationInterface/open-simulation-interface/wiki#additional-information-and-vision) and the [documenation](https://github.com/OpenSimulationInterface/open-simulation-interface/wiki#documentation). 
 
 ## Updates
 
