@@ -17,7 +17,7 @@ As the complexity of automated driving functions rapidly increases, the requirem
 
 ## Changelog
 
-* [Find out about the changes introduces by OSI 3.0](https://github.com/OpenSimulationInterface/open-simulation-interface/files/2297162/osi_overview_v2.2_vs_v3.0.pdf)
+* [Find out about the changes introduced by OSI 3.0](https://github.com/OpenSimulationInterface/open-simulation-interface/files/2297162/osi_overview_v2.2_vs_v3.0.pdf)
 
 ## Discussion
 
